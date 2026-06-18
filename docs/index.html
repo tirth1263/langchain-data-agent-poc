@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Interactive demo site for a LangChain and LangGraph natural-language-to-SQL data agent proof of concept."
+    />
+    <title>LangChain Data Agent PoC</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#demo" aria-label="LangChain Data Agent PoC home">
+        <span class="brand-mark">AI</span>
+        <span>LangChain Data Agent PoC</span>
+      </a>
+      <a class="github-link" href="https://github.com/tirth1263/langchain-data-agent-poc">
+        <span aria-hidden="true">&lt;/&gt;</span>
+        GitHub
+      </a>
+    </header>
+
+    <main>
+      <section class="workspace" id="demo">
+        <aside class="question-rail" aria-label="Question controls">
+          <p class="eyebrow">Demo Console</p>
+          <h1>Ask a business question. Inspect the SQL before it runs.</h1>
+
+          <div class="domain-toggle" role="tablist" aria-label="Data domain">
+            <button class="selected" type="button" data-domain="sales">Sales</button>
+            <button type="button" data-domain="support">Support</button>
+          </div>
+
+          <div class="question-list" id="question-list"></div>
+
+          <div class="stack-note">
+            <strong>Local sample data</strong>
+            <span>customers, products, orders, support_tickets</span>
+          </div>
+        </aside>
+
+        <section class="analysis-panel" aria-live="polite">
+          <div class="query-header">
+            <div>
+              <p class="eyebrow" id="active-domain">Sales domain</p>
+              <h2 id="active-question">What is revenue by region?</h2>
+            </div>
+            <div class="metric">
+              <span>Top metric</span>
+              <strong id="top-metric">$16,097.2</strong>
+            </div>
+          </div>
+
+          <div class="summary-band">
+            <span aria-hidden="true">OK</span>
+            <p id="summary-text"></p>
+          </div>
+
+          <div class="split-grid">
+            <div class="sql-pane">
+              <div class="pane-title">Generated SQL</div>
+              <pre id="sql-block"></pre>
+            </div>
+            <div class="chart-pane">
+              <div class="pane-title">Suggested chart</div>
+              <div id="chart"></div>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead id="result-head"></thead>
+              <tbody id="result-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="pipeline-section" aria-label="Pipeline and product preview">
+        <div>
+          <p class="eyebrow">LangGraph Pipeline</p>
+          <h2>Small enough to read. Complete enough to explain.</h2>
+          <div class="pipeline-list">
+            <div><strong>Rewrite</strong><span>Follow-ups become standalone analytics questions.</span></div>
+            <div><strong>Route</strong><span>The domain router selects sales or support.</span></div>
+            <div><strong>Generate</strong><span>The SQL prompt sees only the selected schema.</span></div>
+            <div><strong>Guard</strong><span>The validator blocks writes, comments, extra statements, and foreign tables.</span></div>
+            <div><strong>Execute</strong><span>SQLite runs against local CSV-backed sample data.</span></div>
+            <div><strong>Summarize</strong><span>The response includes an insight and chart suggestion.</span></div>
+          </div>
+        </div>
+        <figure>
+          <img src="assets/project-preview.png" alt="Streamlit data agent interface preview" />
+          <figcaption>Streamlit UI from the repository, using the bundled CSV sample data.</figcaption>
+        </figure>
+      </section>
+    </main>
+
+    <footer>
+      <span>Built with LangChain, LangGraph, Nebius Token Factory, SQLite, Streamlit, and GitHub Pages.</span>
+      <a href="https://github.com/tirth1263/langchain-data-agent-poc">View source</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+

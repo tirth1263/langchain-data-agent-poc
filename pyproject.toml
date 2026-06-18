@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langchain-data-agent-poc"
+version = "0.1.0"
+description = "A compact LangChain + LangGraph natural-language-to-SQL data agent powered by Nebius Token Factory."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Tirth Rank" }
+]
+dependencies = [
+  "altair>=5.4.0",
+  "langchain-openai>=0.2.0",
+  "langgraph>=0.2.0",
+  "pandas>=2.2.0",
+  "python-dotenv>=1.0.1",
+  "streamlit>=1.37.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0",
+  "ruff>=0.6.0",
+]
+
+[project.scripts]
+langchain-data-agent = "main:main"
+
+[tool.setuptools]
+py-modules = [
+  "agent",
+  "app",
+  "config",
+  "dataset",
+  "main",
+  "sql_safety",
+  "visualization",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+

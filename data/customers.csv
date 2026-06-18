@@ -1,0 +1,14 @@
+customer_id,customer_name,segment,region
+1,Acme Retail,Enterprise,North America
+2,Northstar Labs,Mid-Market,North America
+3,Bluewave Foods,SMB,Europe
+4,Orbit Health,Enterprise,Europe
+5,Sunrise Supply,Mid-Market,Asia Pacific
+6,Canyon Outfitters,SMB,North America
+7,Vertex Finance,Enterprise,Asia Pacific
+8,Greenfield Schools,Mid-Market,Europe
+9,Metro Design,SMB,Latin America
+10,Apex Logistics,Enterprise,Latin America
+11,Pioneer Media,Mid-Market,North America
+12,Harbor Clinics,SMB,Asia Pacific
+

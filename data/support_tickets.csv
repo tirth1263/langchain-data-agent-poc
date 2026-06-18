@@ -1,0 +1,25 @@
+ticket_id,created_date,customer_id,category,priority,status,resolution_hours,satisfaction_score
+9001,2026-01-03,1,Billing,High,Closed,8.5,4.6
+9002,2026-01-07,2,Login,Medium,Closed,5.0,4.8
+9003,2026-01-11,3,Integration,Urgent,In Progress,,
+9004,2026-01-21,4,Performance,High,Closed,18.0,4.1
+9005,2026-02-01,5,Data Quality,Medium,Open,,
+9006,2026-02-05,6,Billing,Low,Closed,24.0,3.9
+9007,2026-02-12,7,Security,Urgent,Open,,
+9008,2026-02-16,8,Integration,High,In Progress,,
+9009,2026-02-23,9,Login,Medium,Closed,6.0,4.4
+9010,2026-03-02,10,Performance,Urgent,Closed,14.5,4.2
+9011,2026-03-08,11,Data Quality,High,Open,,
+9012,2026-03-13,12,Billing,Low,Closed,16.0,4.0
+9013,2026-03-20,1,Integration,Urgent,In Progress,,
+9014,2026-04-01,2,Performance,Medium,Closed,22.0,4.3
+9015,2026-04-05,3,Security,High,Open,,
+9016,2026-04-12,4,Data Quality,Urgent,Closed,10.0,4.5
+9017,2026-04-19,5,Login,Low,Closed,4.0,4.9
+9018,2026-05-03,6,Billing,Medium,In Progress,,
+9019,2026-05-07,7,Integration,Urgent,Open,,
+9020,2026-05-14,8,Performance,High,Closed,20.5,4.0
+9021,2026-05-22,9,Data Quality,Medium,Open,,
+9022,2026-06-01,10,Security,Urgent,In Progress,,
+9023,2026-06-08,11,Login,Low,Closed,3.5,4.7
+9024,2026-06-13,12,Integration,High,Open,,

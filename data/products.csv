@@ -1,0 +1,10 @@
+product_id,product_name,category,reorder_level,stock_quantity,unit_cost
+101,Insight Dashboard,Analytics,20,36,220.00
+102,Revenue Forecast Pack,Analytics,15,12,310.00
+103,Workflow Automator,Operations,18,42,180.00
+104,Support Copilot,Service,16,9,260.00
+105,Data Quality Monitor,Data,12,14,150.00
+106,Executive KPI Wall,Analytics,10,8,420.00
+107,Inventory Sentinel,Operations,14,29,195.00
+108,Customer 360 Add-on,Data,22,21,175.00
+
